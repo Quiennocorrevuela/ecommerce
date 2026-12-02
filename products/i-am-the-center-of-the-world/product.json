@@ -3,14 +3,22 @@
   "title": "I am the center of the world",
   "author": "Mia Sala-Patau",
   "authorId": "mia-sala-patau",
-  "price": 12.0,
+  "price": 12,
   "weight": 90,
   "details": {
     "publisher": "quien no corre, vuela",
-    "binding": {"es": "encolado", "ca": "encolat", "en": "perfect-bound"},
+    "binding": {
+      "es": "encolado",
+      "ca": "encolat",
+      "en": "perfect-bound"
+    },
     "pages": 44,
     "size": "221 × 90 mm",
-    "year": {"es": "diciembre 2025", "ca": "desembre 2025", "en": "December 2025"},
+    "year": {
+      "es": "diciembre 2025",
+      "ca": "desembre 2025",
+      "en": "December 2025"
+    },
     "edition": {
       "es": "1ª edición · 50 copias",
       "ca": "1a edició · 50 còpies",
@@ -34,5 +42,11 @@
       "*or how to stop being the center of the world."
     ]
   },
-  "photos": ["1", "2", "3", "4", "5"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ]
 }

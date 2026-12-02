@@ -3,14 +3,22 @@
   "title": "La mort i la primavera",
   "author": "Sofia Milena",
   "authorId": "sofia-milena",
-  "price": 25.0,
+  "price": 25,
   "weight": 180,
   "details": {
     "publisher": "quien no corre, vuela",
-    "binding": {"es": "cosido", "ca": "cosit", "en": "sewn-bound"},
+    "binding": {
+      "es": "cosido",
+      "ca": "cosit",
+      "en": "sewn-bound"
+    },
     "pages": 68,
     "size": "148 × 210 mm",
-    "year": {"es": "junio 2026", "ca": "juny 2026", "en": "June 2026"},
+    "year": {
+      "es": "junio 2026",
+      "ca": "juny 2026",
+      "en": "June 2026"
+    },
     "edition": {
       "es": "1ª edición · 50 copias",
       "ca": "1a edició · 50 còpies",
@@ -31,5 +39,14 @@
       "The title appears as a premonition, a future already poised to be fulfilled."
     ]
   },
-  "photos": ["1", "2", "3", "4", "5", "6", "7", "8"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ]
 }

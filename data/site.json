@@ -4,7 +4,11 @@
   "title": "Quien no corre, vuela",
   "url": "https://quiennocorrevuela.com",
   "lang": "es",
-  "langs": ["es", "ca", "en"],
+  "langs": [
+    "es",
+    "ca",
+    "en"
+  ],
   "description": {
     "es": "Quien no corre, vuela es un proyecto editorial de autoedición que nace de la necesidad de crear colectivamente, entendiendo lo visual como un espacio de expresión, encuentro y comunicación.",
     "ca": "Quien no corre, vuela és un projecte editorial d'autoedició que neix de la necessitat de crear col·lectivament, entenent allò visual com un espai d'expressió, trobada i comunicació.",
@@ -12,7 +16,11 @@
   },
   "lists": {
     "shop": {
-      "name": {"es": "tienda", "ca": "botiga", "en": "shop"},
+      "name": {
+        "es": "tienda",
+        "ca": "botiga",
+        "en": "shop"
+      },
       "products": [
         "la-mort-i-la-primavera",
         "archivo-en-pixel",
@@ -23,8 +31,14 @@
       ]
     },
     "authors": {
-      "name": {"es": "autoras", "ca": "autores", "en": "authors"},
-      "authors": ["mia-sala-patau"]
+      "name": {
+        "es": "autoras",
+        "ca": "autores",
+        "en": "authors"
+      },
+      "authors": [
+        "mia-sala-patau"
+      ]
     }
   }
 }

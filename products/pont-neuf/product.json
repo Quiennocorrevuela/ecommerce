@@ -1,17 +1,28 @@
 {
   "$schema": "../../schema/product.json",
-  "title": ["Pont Neuf", "Diario de Laboratorio I"],
+  "title": [
+    "Pont Neuf",
+    "Diario de Laboratorio I"
+  ],
   "author": "Sofia Milena",
   "authorId": "sofia-milena",
-  "price": 12.0,
+  "price": 12,
   "weight": 130,
   "soldOut": true,
   "details": {
     "publisher": "quien no corre, vuela",
-    "binding": {"es": "cosido", "ca": "cosit", "en": "sewn-bound"},
+    "binding": {
+      "es": "cosido",
+      "ca": "cosit",
+      "en": "sewn-bound"
+    },
     "pages": null,
     "size": "148 × 210 mm",
-    "year": {"es": "febrero 2025", "ca": "febrer 2025", "en": "February 2025"},
+    "year": {
+      "es": "febrero 2025",
+      "ca": "febrer 2025",
+      "en": "February 2025"
+    },
     "edition": {
       "es": "2ª edición · 20 copias",
       "ca": "2a edició · 20 còpies",
@@ -32,5 +43,12 @@
       "At the same time, it presents a journey through different cities and portraits of the same person at different moments over the course of a year, as witnesses to a bond. The images intertwine with writings and test prints. After all, isn’t a bond something that is built over time, through successes and mistakes, changes and learning?"
     ]
   },
-  "photos": ["1", "2", "3", "4", "5", "6"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6"
+  ]
 }

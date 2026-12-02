@@ -3,14 +3,22 @@
   "title": "No time left for the square",
   "author": "Andrea Carilla",
   "authorId": "andrea-carilla",
-  "price": 14.0,
+  "price": 14,
   "weight": 60,
   "details": {
     "publisher": "quien no corre, vuela",
-    "binding": {"es": "cosido", "ca": "cosit", "en": "sewn-bound"},
+    "binding": {
+      "es": "cosido",
+      "ca": "cosit",
+      "en": "sewn-bound"
+    },
     "pages": 24,
     "size": "105 × 148 mm",
-    "year": {"es": "septiembre 2026", "ca": "setembre 2026", "en": "September 2026"},
+    "year": {
+      "es": "septiembre 2026",
+      "ca": "setembre 2026",
+      "en": "September 2026"
+    },
     "edition": {
       "es": "1ª edición · 30 copias",
       "ca": "1a edició · 30 còpies",
@@ -34,5 +42,11 @@
       "In the face of a city that seems to have forgotten how to stop, remain, wait, or simply be, staying becomes a quiet form of resistance."
     ]
   },
-  "photos": ["1", "2", "3", "4", "5"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ]
 }

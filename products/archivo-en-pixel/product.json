@@ -3,14 +3,22 @@
   "title": "Archivo en Pixel",
   "author": "Andrea Carilla",
   "authorId": "andrea-carilla",
-  "price": 15.0,
+  "price": 15,
   "weight": 80,
   "details": {
     "publisher": "quien no corre, vuela",
-    "binding": {"es": "pinzado", "ca": "pinçat", "en": "clip-bound"},
+    "binding": {
+      "es": "pinzado",
+      "ca": "pinçat",
+      "en": "clip-bound"
+    },
     "pages": 32,
     "size": "140,3 × 185 mm",
-    "year": {"es": "febrero 2025", "ca": "febrer 2025", "en": "February 2025"},
+    "year": {
+      "es": "febrero 2025",
+      "ca": "febrer 2025",
+      "en": "February 2025"
+    },
     "edition": {
       "es": "1ª edición · 50 copias",
       "ca": "1a edició · 50 còpies",
@@ -31,5 +39,13 @@
       "A blurred memory, like these images: fragmented and out of focus."
     ]
   },
-  "photos": ["1", "2", "3", "4", "5", "6", "7"]
+  "photos": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7"
+  ]
 }
